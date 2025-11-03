@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 🛒 shopping hub </title>
+     <style>
+        body {
+            background: radial-gradient(circle, #ebbebe, #ee6666);
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        ::selection {
+            background: #f1de72; 
+            color: rgb(14, 0, 0);   
+        }
+
+        h1 {
+            color: #4b2b86;
+            font-size: 3.5em;
+            margin-bottom: 20px;
+        }
+
+        #box1 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+        }
+
+        #box1 div {
+            background: white;
+            border-radius: 12px;
+            width: 250px;
+            padding: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        #box1 div:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        h2, h3, h4, p {
+            margin: 5px 0;
+            color: #441313;
+        }
+
+        h2 {
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        p {
+            font-size: 0.9em;
+            color: #555;
+            max-height: 70px;
+            overflow: hidden;
+        }
+
+        h4 {
+            color: #e63946;
+        }
+    </style>
+</head>
+<body>
+ <h1>Shopping</h1>
+ <br>
+ <select name="" id="select">
+    <option value="" >   -- select category--   </option> </select> 
+    <button onclick="account()">Create account</button>
+<button onclick="log()"> Login to account</button>
+<button><a href="main.html">profile page</a></button>
+<br>
+<div id="box1"></div>
+<br><br>
+<script src="app.js"></script>
+</body>
+</html>
